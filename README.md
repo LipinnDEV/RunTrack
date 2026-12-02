@@ -130,6 +130,3 @@ database/   script opcional para criar um usuário dedicado no MySQL local
 
 Felipe Da Silva Mousinho: [github.com/LipinnDEV](https://github.com/LipinnDEV)
 
-## Licença
-
-Escolha uma licença antes de publicar (por exemplo, MIT) e adicione o arquivo `LICENSE` na raiz.
