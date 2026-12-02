@@ -80,7 +80,6 @@ $env:RUNTRACK_TEST_DB_USERNAME="root"
 $env:RUNTRACK_TEST_DB_PASSWORD="sua-senha"
 mvn test
 ```
-
 ## API
 
 | Método | Rota | Descrição |
